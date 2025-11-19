@@ -1,0 +1,2 @@
+# ai-init
+start ai
